@@ -1,0 +1,6 @@
+{
+  "name": "KM Profit",
+  "description": "Uma aplicação financeira para motoristas gerenciarem seus faturamentos, despesas e calcularem o combustível mais vantajoso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
